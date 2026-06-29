@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stackly Real Estate Login</title>
+
+<link rel="stylesheet" href="login.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Left Content -->
+    <div class="left-side">
+
+        <div class="logo">
+            <h1>STACKLY</h1>
+            <p>Premium Real Estate Platform</p>
+        </div>
+
+        <h2>Luxury Property Access Portal</h2>
+
+        <p class="desc">
+            Manage premium villas, smart apartments and elite
+            investments from one powerful dashboard system.
+        </p>
+
+        <ul>
+            <li><i class="fas fa-home"></i> Luxury Villas</li>
+            <li><i class="fas fa-building"></i> Modern Apartments</li>
+            <li><i class="fas fa-shield-alt"></i> Secure Investment</li>
+        </ul>
+
+    </div>
+
+    <!-- Right Side -->
+    <div class="right-side">
+
+        <!-- Login Form -->
+        <div id="loginForm">
+
+            <h2>Member Login</h2>
+            <p>Access your dashboard</p>
+
+            <input type="email" id="loginEmail" placeholder="Email Address">
+
+            <input type="password" id="loginPassword" placeholder="Password">
+
+            <button onclick="loginUser()">
+                LOGIN SECURELY
+            </button>
+
+            <p class="link">
+                Don't have an account?
+                <span onclick="showSignup()">Create Account </span>
+            </p>
+
+        </div>
+
+        <!-- Signup Form -->
+        <<div id="signupForm" style="display:none;">
+
+    <h2>Create Account</h2>
+
+    <div class="input-box">
+        <i class="fas fa-user"></i>
+        <input type="text" id="signupName"
+        placeholder="Full Name">
+    </div>
+
+    <div class="input-box">
+        <i class="fas fa-envelope"></i>
+        <input type="email" id="signupEmail"
+        placeholder="Email Address">
+    </div>
+
+    <div class="input-box">
+        <i class="fas fa-lock"></i>
+        <input type="password" id="signupPassword"
+        placeholder="Create Password">
+    </div>
+
+    <button onclick="registerUser()">
+        CREATE ACCOUNT
+    </button>
+
+    <p class="link">
+        Already have an account?
+        <span onclick="showLogin()">Login</span>
+    </p>
+
+</div>
+
+    </div>
+
+</div>
+
+<script src="login.js"></script>
+
+</body>
+</html>

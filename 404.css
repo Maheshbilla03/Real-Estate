@@ -1,0 +1,159 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+position:relative;
+
+background:url("https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1600")
+center/cover no-repeat;
+}
+
+.overlay{
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.7);
+backdrop-filter:blur(4px);
+}
+
+.container{
+position:relative;
+z-index:2;
+text-align:center;
+}
+
+.error-box{
+background:rgba(255,255,255,0.08);
+padding:50px;
+border-radius:25px;
+backdrop-filter:blur(15px);
+border:1px solid rgba(255,255,255,0.2);
+
+animation:floatBox 4s ease-in-out infinite;
+}
+
+.error-box h1{
+font-size:140px;
+color:#ffd700;
+text-shadow:0 0 30px #ffd700;
+animation:glow 2s infinite alternate;
+}
+
+.error-box h2{
+font-size:40px;
+color:white;
+margin-bottom:15px;
+}
+
+.error-box p{
+font-size:18px;
+color:#ddd;
+margin-bottom:30px;
+line-height:1.8;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#ffd700;
+color:black;
+text-decoration:none;
+font-weight:bold;
+border-radius:50px;
+transition:.4s;
+}
+
+.btn:hover{
+transform:translateY(-5px);
+box-shadow:0 0 30px #ffd700;
+}
+
+.btn i{
+margin-right:10px;
+}
+
+/* Background Zoom Animation */
+
+body::before{
+content:"";
+position:absolute;
+width:100%;
+height:100%;
+background:inherit;
+animation:bgZoom 15s infinite alternate;
+z-index:-1;
+}
+
+/* Floating Animation */
+
+@keyframes floatBox{
+
+0%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(-15px);
+}
+
+100%{
+transform:translateY(0);
+}
+
+}
+
+/* Glow */
+
+@keyframes glow{
+
+from{
+text-shadow:0 0 15px #ffd700;
+}
+
+to{
+text-shadow:
+0 0 30px #ffd700,
+0 0 60px #ffd700;
+}
+
+}
+
+/* Background Animation */
+
+@keyframes bgZoom{
+
+0%{
+transform:scale(1);
+}
+
+100%{
+transform:scale(1.15);
+}
+
+}
+
+@media(max-width:768px){
+
+.error-box{
+width:90%;
+padding:30px;
+}
+
+.error-box h1{
+font-size:90px;
+}
+
+.error-box h2{
+font-size:28px;
+}
+
+}

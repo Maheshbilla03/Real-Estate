@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dream Homes Real Estate</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+<!-- Navbar -->
+<header>
+  <!-- Logo -->
+  <div class="logo">
+    
+    <a href="index.html">
+        <img src="logo1-compressed.webp" alt="Stackly Logo">
+    </a>
+</div>
+
+  <!-- Navigation -->
+  <nav id="navMenu">
+    <a href="#home">Home</a>
+    <a href="about.html">About</a>
+    <a href="#properties">Properties</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+
+    <a href="login.html" class="login-btn">Sign<span > up</span></a>
+  </nav>
+
+  <!-- Mobile Menu Button -->
+  <div class="menu-btn" onclick="toggleMenu()">
+    <i class="fas fa-bars"></i>
+  </div>
+</header>
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+        <h1>Find Your Perfect Property</h1>
+        <p>
+            Discover luxury villas, apartments, plots, and commercial spaces
+            in prime locations at the best prices.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#properties" class="btn">Browse Properties</a>
+            <a href="#contact" class="btn btn-outline">Contact Us</a>
+        </div>
+
+        <!-- Search Box -->
+        <div class="search-box">
+            <input type="text" placeholder="Enter Location">
+            
+            <select>
+                <option>Property Type</option>
+                <option>Apartment</option>
+                <option>Villa</option>
+                <option>Plot</option>
+                <option>Commercial</option>
+            </select>
+
+            <select>
+                <option>Budget</option>
+                <option>₹20L - ₹50L</option>
+                <option>₹50L - ₹1Cr</option>
+                <option>₹1Cr+</option>
+            </select>
+
+           <a href="404.html">
+  <button>Search</button>
+</a>
+        </div>
+
+        <!-- Stats -->
+        <div class="hero-stats">
+            <div>
+                <h3>500+</h3>
+                <span>Properties</span>
+            </div>
+
+            <div>
+                <h3>200+</h3>
+                <span>Happy Clients</span>
+            </div>
+
+            <div>
+                <h3>15+</h3>
+                <span>Years Experience</span>
+            </div>
+        </div>
+    </div>
+</section>s
+
+
+<!-- Stats Marquee -->
+<section class="stats">
+
+  <div class="stats-track">
+
+    <div class="stat-box">
+      <h2>1500+</h2>
+      <p>Properties Sold</p>
+    </div>
+
+    <div class="stat-box">
+      <h2>500+</h2>
+      <p>Happy Clients</p>
+    </div>
+
+    <div class="stat-box">
+      <h2>50+</h2>
+      <p>Expert Agents</p>
+    </div>
+
+    <div class="stat-box">
+      <h2>10+</h2>
+      <p>Years Experience</p>
+    </div>
+
+    <!-- Duplicate Items for Infinite Scroll -->
+
+    <div class="stat-box">
+      <h2>1500+</h2>
+      <p>Properties Sold</p>
+    </div>
+
+    <div class="stat-box">
+      <h2>500+</h2>
+      <p>Happy Clients</p>
+    </div>
+
+    <div class="stat-box">
+      <h2>50+</h2>
+      <p>Expert Agents</p>
+    </div>
+
+    <div class="stat-box">
+      <h2>10+</h2>
+      <p>Years Experience</p>
+    </div>
+
+  </div>
+
+</section>
+
+<section class="about" id="about">
+
+    <div class="about-content">
+        <span class="section-tag">ABOUT US</span>
+
+        <h2>Building Stackly, Creating Homes</h2>
+
+        <p>
+            We are a trusted real estate company dedicated to helping families
+            and businesses discover the perfect property. From luxury villas
+            to premium apartments, we provide verified listings and expert guidance.
+        </p>
+
+        <div class="about-features">
+            <div class="feature-box">
+                <i class="fas fa-map-marker-alt"></i>
+                <h4>Prime Locations</h4>
+            </div>
+
+            <div class="feature-box">
+                <i class="fas fa-home"></i>
+                <h4>Verified Properties</h4>
+            </div>
+
+            <div class="feature-box">
+                <i class="fas fa-user-tie"></i>
+                <h4>Expert Agents</h4>
+            </div>
+
+            <div class="feature-box">
+                <i class="fas fa-handshake"></i>
+                <h4>Best Deals</h4>
+            </div>
+        </div>
+
+        <a href="#contact" class="about-btn">Get In Touch</a>
+    </div>
+
+    <div class="about-img">
+        <img src="image-1.webp" alt="Real Estate">
+    </div>
+
+</section>
+
+<section class="properties" id="properties">
+
+    <div class="section-title">
+        <span>OUR PROPERTIES</span>
+        <h2>Featured Properties</h2>
+        <p>Explore our premium collection of luxury homes and apartments.</p>
+    </div>
+
+    <div class="property-grid">
+
+        <!-- Card 1 -->
+        <div class="property-card">
+            <img src="image-2.webp" alt="">
+            <div class="property-info">
+                <span class="property-tag">For Sale</span>
+                <h3>Luxury Villa</h3>
+                <p>4 Beds • 3 Baths • 2500 sqft</p>
+                <div class="price-row">
+                    <h4>$450,000</h4>
+                    <a href="#">View</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="property-card">
+            <img src="image-3.webp" alt="">
+            <div class="property-info">
+                <span class="property-tag">For Rent</span>
+                <h3>Modern Apartment</h3>
+                <p>3 Beds • 2 Baths • 1800 sqft</p>
+                <div class="price-row">
+                    <h4>$280,000</h4>
+                    <a href="#">View</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="property-card">
+            <img src="image-4.webp" alt="">
+            <div class="property-info">
+                <span class="property-tag">New</span>
+                <h3>Family House</h3>
+                <p>5 Beds • 4 Baths • 3200 sqft</p>
+                <div class="price-row">
+                    <h4>$620,000</h4>
+                    <a href="#">View</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="property-card">
+            <img src="image-5.webp" alt="">
+            <div class="property-info">
+                <span class="property-tag">Premium</span>
+                <h3>Beach Villa</h3>
+                <p>4 Beds • 4 Baths • 2900 sqft</p>
+                <div class="price-row">
+                    <h4>$700,000</h4>
+                    <a href="#">View</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="property-card">
+            <img src="image-6.webp" alt="">
+            <div class="property-info">
+                <span class="property-tag">Luxury</span>
+                <h3>Penthouse</h3>
+                <p>3 Beds • 3 Baths • 2200 sqft</p>
+                <div class="price-row">
+                    <h4>$850,000</h4>
+                    <a href="#">View</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="property-card">
+            <img src="image-7.webp" alt="">
+            <div class="property-info">
+                <span class="property-tag">Featured</span>
+                <h3>Smart Home</h3>
+                <p>4 Beds • 3 Baths • 2700 sqft</p>
+                <div class="price-row">
+                    <h4>$550,000</h4>
+                    <a href="#">View</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Services -->
+<<section class="services" id="services">
+
+    <div class="section-heading">
+        <span>OUR SERVICES</span>
+        <h2>What We Offer</h2>
+    </div>
+
+    <div class="service-grid">
+
+        <div class="service-card">
+            <i class="fas fa-home"></i>
+            <h3>Property Buying</h3>
+            <p>Find your dream property with expert assistance.</p>
+        </div>
+
+        <div class="service-card">
+            <i class="fas fa-key"></i>
+            <h3>Property Renting</h3>
+            <p>Affordable rentals in prime locations.</p>
+        </div>
+
+        <div class="service-card">
+            <i class="fas fa-chart-line"></i>
+            <h3>Investment Plans</h3>
+            <p>High-return real estate investment opportunities.</p>
+        </div>
+
+        <div class="service-card">
+            <i class="fas fa-building"></i>
+            <h3>Commercial Spaces</h3>
+            <p>Premium office and retail spaces available.</p>
+        </div>
+
+        <div class="service-card">
+            <i class="fas fa-search-location"></i>
+            <h3>Property Valuation</h3>
+            <p>Accurate market analysis and valuation services.</p>
+        </div>
+
+        <div class="service-card">
+            <i class="fas fa-handshake"></i>
+            <h3>Legal Support</h3>
+            <p>Complete legal guidance and documentation.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Testimonials -->
+<section class="testimonials">
+
+    <div class="section-heading">
+        <span>TESTIMONIALS</span>
+        <h2>Happy Clients</h2>
+    </div>
+
+    <div class="timeline">
+
+        <!-- 1 -->
+        <div class="timeline-item left">
+            <div class="number">1</div>
+
+            <div class="testimonial-card">
+                <div class="client-info">
+                    <img src="rajen vagadia_11zon.webp" alt="">
+                    <div>
+                        <h4>John Smith</h4>
+                        <span>Home Buyer</span>
+                    </div>
+                </div>
+
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+
+                <p>"Excellent service and smooth buying process. The team helped us find the perfect dream home."</p>
+            </div>
+        </div>
+
+        <!-- 2 -->
+        <div class="timeline-item right">
+            <div class="number">2</div>
+
+            <div class="testimonial-card">
+                <div class="client-info">
+                    <img src="k_11zon.webp" alt="">
+                    <div>
+                        <h4>Sarah Wilson</h4>
+                        <span>Villa Owner</span>
+                    </div>
+                </div>
+
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+
+                <p>"Found my dream villa within days. Amazing support throughout the process."</p>
+            </div>
+        </div>
+
+        <!-- 3 -->
+        <div class="timeline-item left">
+            <div class="number">3</div>
+
+            <div class="testimonial-card">
+                <div class="client-info">
+                    <img src="m_11zon.webp" alt="">
+                    <div>
+                        <h4>David Brown</h4>
+                        <span>Investor</span>
+                    </div>
+                </div>
+
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+
+                <p>"Professional agents and excellent investment opportunities."</p>
+            </div>
+        </div>
+
+        <!-- 4 -->
+        <div class="timeline-item right">
+            <div class="number">4</div>
+
+            <div class="testimonial-card">
+                <div class="client-info">
+                    <img src="asian_11zon.webp" alt="">
+                    <div>
+                        <h4>Michael Lee</h4>
+                        <span>Property Buyer</span>
+                    </div>
+                </div>
+
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+
+                <p>"Best real estate experience I've ever had. Highly professional team."</p>
+            </div>
+        </div>
+
+        <!-- 5 -->
+        <div class="timeline-item left">
+            <div class="number">5</div>
+
+            <div class="testimonial-card">
+                <div class="client-info">
+                    <img src="h_11zon.webp" alt="">
+                    <div>
+                        <h4>Emma Davis</h4>
+                        <span>Apartment Owner</span>
+                    </div>
+                </div>
+
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+
+                <p>"Transparent pricing and verified properties. Highly recommended."</p>
+            </div>
+        </div>
+
+        <!-- 6 -->
+        <div class="timeline-item right">
+            <div class="number">6</div>
+
+            <div class="testimonial-card">
+                <div class="client-info">
+                    <img src="rajen vagadia_11zon.webp" alt="">
+                    <div>
+                        <h4>James Miller</h4>
+                        <span>Real Estate Investor</span>
+                    </div>
+                </div>
+
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+
+                <p>"Highly recommended for property investments and long-term returns."</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+    <!-- Contact -->
+<section class="contact" id="contact">
+
+    <div class="contact-overlay"></div>
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+            <span class="contact-tag">CONTACT US</span>
+
+            <h2>Let's Find Your Dream Home</h2>
+
+            <p>
+                Looking to buy, rent, or invest in real estate?
+                Our expert team is ready to help you find the perfect property.
+            </p>
+
+            <div class="info-item">
+                <i class="fas fa-phone"></i>
+                <div>
+                    <h4>Call Us</h4>
+                    <span>+91 98765 43210</span>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <i class="fas fa-envelope"></i>
+                <div>
+                    <h4>Email Us</h4>
+                    <span>info@stacklyhomes.com</span>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                    <h4>Location</h4>
+                    <span>Hyderabad, India</span>
+                </div>
+            </div>
+        </div>
+
+        <form class="contact-form">
+            <h3>Send Message</h3>
+
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email Address" required>
+            <input type="text" placeholder="Phone Number" required>
+
+            <textarea rows="5" placeholder="Write your message"></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+
+    </div>
+
+</section>
+<section>
+
+<footer class="footer">
+
+  <div class="footer-overlay"></div>
+
+  <div class="footer-container">
+
+    <!-- Company -->
+ <div class="footer-box">
+    <div class="footer-logo">
+        <a href="index.html">
+            <img src="logo1-compress1-compressed.webp" alt="Stackly Logo">
+        </a>
+    </div>
+
+      <p>
+        We help you find premium apartments, villas, plots,
+        and commercial properties in the best locations.
+      </p>
+
+      <div class="social-icons">
+        <a href="404.html"><i class="fab fa-facebook-f"></i></a>
+        <a href="404.html"><i class="fab fa-instagram"></i></a>
+        <a href="404.html"><i class="fab fa-twitter"></i></a>
+        <a href="404.html"><i class="fab fa-linkedin-in"></i></a>
+        <a href="404.html"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-box">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Properties</a></li>
+        <li><a href="#">Agents</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Property Types -->
+    <div class="footer-box">
+      <h3>Property Types</h3>
+      <ul>
+        <li><a href="#">Luxury Villas</a></li>
+        <li><a href="#">Apartments</a></li>
+        <li><a href="#">Commercial</a></li>
+        <li><a href="#">Plots</a></li>
+        <li><a href="#">Farm Houses</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-box">
+      <h3>Contact Info</h3>
+      <p><i class="fas fa-map-marker-alt"></i> Hyderabad, India</p>
+      <p><i class="fas fa-phone"></i> +91 9876543210</p>
+      <p><i class="fas fa-envelope"></i> info@dreamhomes.com</p>
+      <p><i class="fas fa-clock"></i> Mon - Sat : 9AM - 7PM</p>
+    </div>
+
+  </div>
+
+  <!-- Newsletter -->
+  <div class="newsletter">
+    <h2>Subscribe For Property Updates</h2>
+    <p>Get latest property listings and real estate news.</p>
+
+    <form>
+      <input type="email" placeholder="Enter Your Email">
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+
+  <!-- Footer Bottom -->
+  <div class="footer-bottom">
+    <p>© 2026 DreamHomes Real Estate | All Rights Reserved.</p>
+  </div>
+
+</footer>
+
+ 
+<script src="script.js"></script>
+</body>
+</html>

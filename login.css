@@ -1,0 +1,292 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#0f172a,#1e293b);
+color:white;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:50px;
+}
+
+.left-side{
+flex:1;
+}
+
+.logo h1{
+color:#ffd700;
+font-size:40px;
+margin-bottom:5px;
+}
+
+.logo p{
+color:#ccc;
+margin-bottom:30px;
+}
+
+.left-side h2{
+font-size:48px;
+margin-bottom:20px;
+
+}
+
+.desc{
+font-size:18px;
+color:#d1d5db;
+line-height:1.7;
+margin-bottom:30px;
+}
+
+.left-side ul{
+list-style:none;
+}
+
+.left-side ul li{
+margin:15px 0;
+font-size:20px;
+color:#ffd700;
+}
+
+.left-side i{
+margin-right:10px;
+}
+
+.right-side{
+width:400px;
+background:rgba(255,255,255,0.08);
+padding:35px;
+border-radius:20px;
+backdrop-filter:blur(10px);
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+.right-side h2{
+margin-bottom:10px;
+}
+
+.right-side p{
+margin-bottom:20px;
+color:#ffd700;
+}
+
+input{
+width:100%;
+padding:15px;
+margin-bottom:15px;
+border:none;
+outline:none;
+border-radius:10px;
+background:#1e293b;
+color:white;
+}
+
+button{
+width:100%;
+padding:15px;
+border:none;
+border-radius:10px;
+background:#ffd700;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#ffcc00;
+}
+
+.link{
+text-align:center;
+margin-top:15px;
+}
+
+.link span{
+color:#ffd700;
+cursor:pointer;
+font-weight:bold;
+}
+
+@media(max-width:900px){
+
+.container{
+flex-direction:column;
+text-align:center;
+}
+
+.left-side h2{
+font-size:35px;
+}
+
+.right-side{
+width:100%;
+max-width:400px;
+}
+
+}
+/* Page Load Animation */
+.left-side{
+    flex:1;
+    animation:slideLeft 1.2s ease;
+}
+
+.right-side{
+    width:400px;
+    background:rgba(255,255,255,0.08);
+    padding:35px;
+    border-radius:20px;
+    backdrop-filter:blur(10px);
+    box-shadow:0 10px 30px rgba(0,0,0,0.4);
+    animation:slideRight 1.2s ease;
+}
+
+/* Floating Card Effect */
+.right-side{
+    animation:
+    slideRight 1.2s ease,
+    floatCard 4s ease-in-out infinite;
+}
+
+/* Logo Animation */
+.logo h1{
+    color:#ffd700;
+    font-size:40px;
+    margin-bottom:5px;
+    animation:glow 2s infinite alternate;
+}
+
+/* Input Animation */
+input{
+    width:100%;
+    padding:15px;
+    margin-bottom:15px;
+    border:none;
+    outline:none;
+    border-radius:10px;
+    background:#1e293b;
+    color:white;
+    transition:0.4s;
+}
+
+input:focus{
+    transform:scale(1.03);
+    box-shadow:0 0 15px rgba(255,215,0,0.6);
+}
+
+/* Button Animation */
+button{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background:#ffd700;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.4s;
+}
+
+button:hover{
+    transform:translateY(-4px);
+    box-shadow:0 10px 25px rgba(255,215,0,0.5);
+}
+
+/* List Animation */
+.left-side ul li{
+    margin:15px 0;
+    font-size:20px;
+    color:#ffd700;
+    animation:fadeUp 1.5s ease;
+}
+
+/* Keyframes */
+
+@keyframes slideLeft{
+    from{
+        opacity:0;
+        transform:translateX(-100px);
+    }
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+}
+
+@keyframes slideRight{
+    from{
+        opacity:0;
+        transform:translateX(100px);
+    }
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes glow{
+    from{
+        text-shadow:0 0 10px #ffd700;
+    }
+    to{
+        text-shadow:0 0 25px #ffd700,
+                    0 0 40px #ffd700;
+    }
+}
+
+@keyframes floatCard{
+    0%{
+        transform:translateY(0px);
+    }
+    50%{
+        transform:translateY(-10px);
+    }
+    100%{
+        transform:translateY(0px);
+    }
+}
+.input-box{
+    position:relative;
+    margin-bottom:15px;
+}
+
+.input-box i{
+    position:absolute;
+    left:15px;
+    top:50%;
+    transform:translateY(-50%);
+    color:#ffd700;
+    font-size:16px;
+}
+
+.input-box input{
+    width:100%;
+    padding:15px 15px 15px 45px;
+    border:none;
+    outline:none;
+    border-radius:10px;
+    background:#1e293b;
+    color:white;
+}
